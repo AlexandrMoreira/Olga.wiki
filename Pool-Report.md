@@ -24,4 +24,21 @@ SELECT
    FROM OITM
 ```
 
-   3.2 Template de Anodização --> Para que o usuário tivesse em tela uma coluna contendo as informação da micragem (classe)
+   3.2 Template de Anodização --> Para que o usuário tivesse em tela uma coluna contendo as informação da micragem (classe), foi criado o campo 
+   "Micragem", e dentro dele, a seguinte query:
+
+```
+SUBSTR_REGEXPR( '(.+?)\.' IN BEAS_FTPOS."ItemCode"||'.' OCCURRENCE 6 GROUP 1)
+```
+   Essa query possui a mesma origem, do HANA.
+
+   Além das informações do campo, foi preciso alterar o "Filtro" da aba "Ordenar sequência e Filtro"
+   Antes:
+```
+BEAS_FTHAUPT.TYP IN ('MTO', 'INDUSTRIALIZACAO') AND BEAS_FTHAUPT.APSSTATUS = 1
+```   
+
+   Depois:
+```
+BEAS_FTHAUPT.TYP IN ('MTO', 'INDUSTRIALIZACAO') AND BEAS_FTAPL.AG_ID IN ('ANODIZAR') AND BEAS_FTHAUPT.APSSTATUS = 1
+```
