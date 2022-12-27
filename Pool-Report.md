@@ -8,4 +8,15 @@
 
 ![image](https://user-images.githubusercontent.com/93150624/209695636-0d69a3ee-8577-4023-8e90-94f56652a162.png)
 
+   3.1 Template de Corte --> Para que o usuário tivesse em tela, a informação de corte, mais um campo foi criado, o "Tamanho do corte (mm)":
 
+   ![image](https://user-images.githubusercontent.com/93150624/209696887-98896ea1-ac74-417b-ba46-c3b1917aa6d8.png)
+
+   3.2 Indo até o campo, foi desenvolvido a seguinte query: SUBSTR_REGEXPR( '(.+?)\.' IN BEAS_FTPOS."ItemCode" OCCURRENCE 4 GROUP 1)
+   Essa query nasceu do HANA a partir da seguinte query: 
+
+   ```
+SELECT 
+       SUBSTR_REGEXPR( '(.+?)\.' IN "ItemCode" OCCURRENCE 4 GROUP 1)
+   FROM OITM
+```
