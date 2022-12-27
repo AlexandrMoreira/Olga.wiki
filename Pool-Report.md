@@ -42,3 +42,8 @@ BEAS_FTHAUPT.TYP IN ('MTO', 'INDUSTRIALIZACAO') AND BEAS_FTHAUPT.APSSTATUS = 1
 ```
 BEAS_FTHAUPT.TYP IN ('MTO', 'INDUSTRIALIZACAO') AND BEAS_FTAPL.AG_ID IN ('ANODIZAR') AND BEAS_FTHAUPT.APSSTATUS = 1
 ```
+
+Nota-se que anteriormente, apenas a informação da BEAS_FTHAUPT, com os conteúdos de itens "MTO" e de "INDUSTRIALIZAÇÃO" eram necessários, além de seus status ser 1. O status 1 significa que a OP está planificada.
+
+Após as alterações, onde busca-se apenas itens anodizados em OP's, adicionamos o BEAS_FTAPL, com o AG_ID buscando 'ANODIZAR', e com o status de 1.
+
