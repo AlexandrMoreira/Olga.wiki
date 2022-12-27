@@ -12,7 +12,10 @@
 
    ![image](https://user-images.githubusercontent.com/93150624/209696887-98896ea1-ac74-417b-ba46-c3b1917aa6d8.png)
 
-   3.2 Indo até o campo, foi desenvolvido a seguinte query: SUBSTR_REGEXPR( '(.+?)\.' IN BEAS_FTPOS."ItemCode" OCCURRENCE 4 GROUP 1)
+   3.2 Indo até o campo, foi desenvolvido a seguinte query: 
+```
+   SUBSTR_REGEXPR( '(.+?)\.' IN BEAS_FTPOS."ItemCode" OCCURRENCE 4 GROUP 1)
+```   
    Essa query nasceu do HANA a partir da seguinte query: 
 
    ```
@@ -20,3 +23,5 @@ SELECT
        SUBSTR_REGEXPR( '(.+?)\.' IN "ItemCode" OCCURRENCE 4 GROUP 1)
    FROM OITM
 ```
+
+   3.2 Template de Anodização --> Para que o usuário tivesse em tela uma coluna contendo as informação da micragem (classe)
