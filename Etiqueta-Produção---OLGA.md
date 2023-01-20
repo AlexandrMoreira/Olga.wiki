@@ -18,7 +18,12 @@
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
 
 * **661** - ANODIZAÇÃO
-* 662 - CORTE
-* 663 - DECORAL
-* 664 - PINTURA
+* **662** - CORTE
+* **663** - DECORAL
+* **664** - PINTURA
+
+![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
+
+![image](https://user-images.githubusercontent.com/93150624/213791614-91e8a798-b6a9-453a-80f1-3c679f45bbd7.png)
+
 
