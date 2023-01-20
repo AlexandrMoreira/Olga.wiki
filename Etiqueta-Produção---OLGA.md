@@ -30,3 +30,6 @@
 
 ![image](https://user-images.githubusercontent.com/93150624/213793386-a0ac53c5-97d8-456d-b977-722735be09a3.png)
 
+![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
+
+![image](https://user-images.githubusercontent.com/93150624/213793684-59b7a628-c2d6-4e21-8146-766f0ae54ab8.png)
