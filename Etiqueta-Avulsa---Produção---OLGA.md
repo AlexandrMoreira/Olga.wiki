@@ -42,3 +42,8 @@
 
 ![image](https://user-images.githubusercontent.com/93150624/213795164-2708a084-f584-419c-bd2d-d63df7dcba5b.png)
 
+![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
+
+![image](https://user-images.githubusercontent.com/93150624/213796599-eecdb7a8-4d62-46a9-9d1e-e7f83e31c6bd.png)
+
+
