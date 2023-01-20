@@ -33,3 +33,12 @@
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
 
 ![image](https://user-images.githubusercontent.com/93150624/213793684-59b7a628-c2d6-4e21-8146-766f0ae54ab8.png)
+
+![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
+
+![image](https://user-images.githubusercontent.com/93150624/213794909-249e14d4-15ca-4c36-8141-4b0feb14bbe7.png)
+
+![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
+
+![image](https://user-images.githubusercontent.com/93150624/213795164-2708a084-f584-419c-bd2d-d63df7dcba5b.png)
+
