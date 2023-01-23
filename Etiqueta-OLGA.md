@@ -41,6 +41,7 @@
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
 
 **PARÂMETROS DE IMPRESSÃO**
+
 ![PARÂMETROS IMPRESSORA](https://user-images.githubusercontent.com/93150624/213795164-2708a084-f584-419c-bd2d-d63df7dcba5b.png)
 
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
