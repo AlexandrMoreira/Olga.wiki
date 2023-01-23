@@ -51,7 +51,15 @@
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
 
 **ETIQUETA FINALIZADA**
+
 ![ETIQUETA FINAL](https://user-images.githubusercontent.com/93150624/213798227-5fbafe6d-eb51-45c1-b270-056c3555f208.png)
+
+![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
+
+**CAMINHO ATÉ O LOCAL DE ARMAZENAMENTO DA ETIQUETA:**
+
+![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
+
 
 
 
