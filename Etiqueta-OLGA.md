@@ -40,15 +40,17 @@
 
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
 
-![image](https://user-images.githubusercontent.com/93150624/213795164-2708a084-f584-419c-bd2d-d63df7dcba5b.png)
+**PARÂMETROS DE IMPRESSÃO**
+![PARÂMETROS IMPRESSORA](https://user-images.githubusercontent.com/93150624/213795164-2708a084-f584-419c-bd2d-d63df7dcba5b.png)
 
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
 
-![image](https://user-images.githubusercontent.com/93150624/213796599-eecdb7a8-4d62-46a9-9d1e-e7f83e31c6bd.png)
+![PARÂMETROS IMPRESSORA](https://user-images.githubusercontent.com/93150624/213796599-eecdb7a8-4d62-46a9-9d1e-e7f83e31c6bd.png)
 
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
 
-![image](https://user-images.githubusercontent.com/93150624/213798227-5fbafe6d-eb51-45c1-b270-056c3555f208.png)
+**ETIQUETA FINALIZADA**
+![ETIQUETA FINAL](https://user-images.githubusercontent.com/93150624/213798227-5fbafe6d-eb51-45c1-b270-056c3555f208.png)
 
 
 
