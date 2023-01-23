@@ -32,7 +32,7 @@
 
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
 
-[Script Etiqueta](https://github.com/AlexandrMoreira/Olga/blob/b17fac0d3bbaf12ac61495ff65255b0b8eec981d/Script%20Etiqueta)
+**SCRIPT DA ETIQUETA: **[LINK P/ O SCRIPT](https://github.com/AlexandrMoreira/Olga/blob/b17fac0d3bbaf12ac61495ff65255b0b8eec981d/Script%20Etiqueta)
 ![image](https://user-images.githubusercontent.com/93150624/213793684-59b7a628-c2d6-4e21-8146-766f0ae54ab8.png)
 
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
