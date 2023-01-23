@@ -58,10 +58,11 @@
 
 **CAMINHO ATÉ O LOCAL DE ARMAZENAMENTO DA ETIQUETA:**
 
-NO AMBIENTE DA OLGA --> ![image](https://user-images.githubusercontent.com/93150624/214049631-3c7d9329-3a86-425a-a888-9bc6ec1509a9.png)
+NO AMBIENTE DA OLGA ACESSAR O SEGUINTE CAMINHO: ![image](https://user-images.githubusercontent.com/93150624/214049631-3c7d9329-3a86-425a-a888-9bc6ec1509a9.png)
 
 ![SETA](https://user-images.githubusercontent.com/93150624/213790546-d1a772d7-3e7e-4442-a866-6e7984e78d2d.png)
 
+![image](https://user-images.githubusercontent.com/93150624/214049793-727a45d6-a348-4a1b-a7ac-76016b1c025a.png)
 
 
 
